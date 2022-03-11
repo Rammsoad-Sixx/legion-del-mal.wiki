@@ -3,4 +3,4 @@
 Hola mundo en wikis
 
 
-Para mayor información vaya al [Escribame aquí](Contacto)
+Para mayor información vaya al [Escribame aquí](Contact)
